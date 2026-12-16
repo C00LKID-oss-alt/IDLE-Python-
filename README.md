@@ -37,7 +37,7 @@
 ## Usage
 
 1. Copy the `config-highlight.cfg` file from [`themes/`](https://github.com/C00LKID-oss-alt/IDLE-Python-/tree/main/assets/themes) to `<home directory>/.idlerc/`.
-2. Open **IDLE** > **Preferences** , choose the **Highlight** tab and choose your prefered Catppuccin theme.
+2. Open **IDLE** > **Preferences** , choose the **Highlight** tab and choose your preferred Catppuccin theme.
 
 > If your OS prompts whether if you want to **Replace** or **Stop**, choose **Replace**. 
 
