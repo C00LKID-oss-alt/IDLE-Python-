@@ -19,32 +19,25 @@
 
 <details>
 <summary>🌻 Latte</summary>
-<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/latte.webp"/>
+<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/latte.webp" height="1000" width="500"/>
 </details>
 <details>
 <summary>🪴 Frappé</summary>
-<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/previews/frappe.webp"/>
+<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/frappe.webp" height="1000" width="500"/>
 </details>
 <details>
 <summary>🌺 Macchiato</summary>
-<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/previews/macchiato.webp"/>
+<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/macchiato.webp" height="1000" width="500"/>
 </details>
 <details>
 <summary>🌿 Mocha</summary>
-<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/previews/mocha.webp"/>
+<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/mocha.webp" height="1000" width="500"/>
 </details>
 
 ## Usage
 
-1. Download the flavor of your choice.
-2. Open the app and go to **Preferences** > **Appearance** > **Import theme**.
-3. Select the downloaded flavor file.
-
-<!-- The FAQ section is optional. Remove if needed.-->
-## 🙋 FAQ
-
-- Q: **_"How can I do X?"_**\
-  A: ...
+1. Copy the `config-highlight.cfg` file from [`themes/`](https://github.com/C00LKID-oss-alt/IDLE-Python-/tree/main/assets/themes) to `<home directory>/.idlerc/`.
+2. Open **IDLE** > **Preferences** , choose the **Highlight** tab and choose your prefered Catppuccin theme.
 
 ## 💝 Thanks to
 
