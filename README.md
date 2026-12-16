@@ -43,7 +43,7 @@
 
 ## 💝 Thanks to
 
-- [Human](https://github.com/catppuccin)
+- [C00LKID-oss-alt](https://github.com/C00LKID-oss-alt)
 
 &nbsp;
 
