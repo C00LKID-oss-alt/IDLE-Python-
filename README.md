@@ -19,24 +19,24 @@
 
 <details>
 <summary>🌻 Latte</summary>
-<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/latte.png" height="1000" width="500"/>
+<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/latte.png" height="1000" width="500"/>
 </details>
 <details>
 <summary>🪴 Frappé</summary>
-<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/frappe.png" height="1000" width="500"/>
+<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/frappe.png" height="1000" width="500"/>
 </details>
 <details>
 <summary>🌺 Macchiato</summary>
-<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/macchiato.png" height="1000" width="500"/>
+<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/macchiato.png" height="1000" width="500"/>
 </details>
 <details>
 <summary>🌿 Mocha</summary>
-<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/mocha.png" height="1000" width="500"/>
+<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/mocha.png" height="1000" width="500"/>
 </details>
 
 ## Usage
 
-1. Copy the `config-highlight.cfg` file from [`themes/`](https://github.com/C00LKID-oss-alt/IDLE-Python-/tree/main/assets/themes) to `<home directory>/.idlerc/`.
+1. Copy the `config-highlight.cfg` file from [`assets/themes/`](https://github.com/C00LKID-oss-alt/IDLE-Python-/tree/main/assets/themes) to `<home directory>/.idlerc/`.
 2. Open **IDLE** > **Preferences** , choose the **Highlight** tab and choose your preferred Catppuccin theme.
 
 > If your OS prompts whether if you want to **Replace** or **Stop**, choose **Replace**. 
