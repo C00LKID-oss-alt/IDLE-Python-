@@ -6,37 +6,37 @@
 </h3>
 
 <p align="center">
-	<a href="https://github.com/catppuccin/template/stargazers"><img src="https://img.shields.io/github/stars/catppuccin/template?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
-	<a href="https://github.com/catppuccin/template/issues"><img src="https://img.shields.io/github/issues/catppuccin/template?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
-	<a href="https://github.com/catppuccin/template/contributors"><img src="https://img.shields.io/github/contributors/catppuccin/template?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
+	<a href="https://github.com/C00LKID-oss-alt/python-idle/stargazers"><img src="https://img.shields.io/github/stars/C00LKID-oss-alt/python-idle?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
+	<a href="https://github.com/C00LKID-oss-alt/python-idle/issues"><img src="https://img.shields.io/github/issues/C00LKID-oss-alt/python-idle?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
+	<a href="https://github.com/C00LKID-oss-alt/python-idle/graphs/contributors"><img src="https://img.shields.io/github/contributors/C00LKID-oss-alt/python-idle?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
 </p>
 
 <p align="center">
-	<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/preview.webp" height="1000" width="500"/>
+	<img src="https://github.com/C00LKID-oss-alt/python-idle/blob/main/assets/previews/preview.webp" height="1000" width="500"/>
 </p>
 
 ## Previews
 
 <details>
 <summary>🌻 Latte</summary>
-<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/latte.png" height="1000" width="500"/>
+<img src="https://github.com/C00LKID-oss-alt/python-idle/blob/main/assets/previews/latte.png" height="1000" width="500"/>
 </details>
 <details>
 <summary>🪴 Frappé</summary>
-<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/frappe.png" height="1000" width="500"/>
+<img src="https://github.com/C00LKID-oss-alt/python-idle/blob/main/assets/previews/frappe.png" height="1000" width="500"/>
 </details>
 <details>
 <summary>🌺 Macchiato</summary>
-<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/macchiato.png" height="1000" width="500"/>
+<img src="https://github.com/C00LKID-oss-alt/python-idle/blob/main/assets/previews/macchiato.png" height="1000" width="500"/>
 </details>
 <details>
 <summary>🌿 Mocha</summary>
-<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/mocha.png" height="1000" width="500"/>
+<img src="https://github.com/C00LKID-oss-alt/python-idle/blob/main/assets/previews/mocha.png" height="1000" width="500"/>
 </details>
 
 ## Usage
 
-1. Copy the `config-highlight.cfg` file from [`assets/themes/`](https://github.com/C00LKID-oss-alt/IDLE-Python-/tree/main/assets/themes) to `<home directory>/.idlerc/`.
+1. Copy the `config-highlight.cfg` file from [`assets/themes/`](https://github.com/C00LKID-oss-alt/python-idle/blob/main/assets/themes/config-highlight.cfg) to `<home directory>/.idlerc/`.
 2. Open **IDLE** > **Preferences** , choose the **Highlights** tab and choose your preferred Catppuccin theme.
 
 > If your OS prompts whether if you want to **Replace** or **Stop**, choose **Replace**. 
