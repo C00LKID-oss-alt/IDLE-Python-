@@ -19,19 +19,19 @@
 
 <details>
 <summary>🌻 Latte</summary>
-<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/latte.webp" height="1000" width="500"/>
+<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/latte.png" height="1000" width="500"/>
 </details>
 <details>
 <summary>🪴 Frappé</summary>
-<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/frappe.webp" height="1000" width="500"/>
+<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/frappe.png" height="1000" width="500"/>
 </details>
 <details>
 <summary>🌺 Macchiato</summary>
-<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/macchiato.webp" height="1000" width="500"/>
+<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/macchiato.png" height="1000" width="500"/>
 </details>
 <details>
 <summary>🌿 Mocha</summary>
-<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/mocha.webp" height="1000" width="500"/>
+<img src="https://github.com/C00LKID-oss-alt/IDLE-Python-/blob/main/assets/previews/catwalk/mocha.png" height="1000" width="500"/>
 </details>
 
 ## Usage
